@@ -107,17 +107,25 @@ A local-first inventory management system with a web interface and backend servi
 
 ---
 
-### 🤖 CoolBreeze AI — AI-Powered HVAC Support Platform
+### 🤖 [Ventus — AI-Powered HVAC Support Platform](https://github.com/mrrobot-05/ventus)
 
-**Django · LLMs · RAG · AI Workflows**
+**Django · Agentic Workflows · Tool Calling · LLM Integration**
 
-An AI-powered HVAC support application integrating knowledge retrieval with specialized AI-assisted workflows.
+A Django-based AI customer support platform that combines LLM-powered agents, scoped tools and structured human-review workflows.
 
 - RAG-based knowledge retrieval for domain-specific HVAC assistance.
 - ChromaDB and embedding-based retrieval.
 - AI-assisted workflows for support, managerial review and risk analysis.
+- Developed AI agent workflows for customer support interactions.
+- Implemented scoped tools for order lookup, policy search and refund requests.
+- Built bounded tool-calling workflows to handle support operations.
+  Added a two-stage refund review process with manager approval and risk assessment.
+  Implemented replayable Server-Sent Events (SSE) timelines and a staff-facing support console.
+- Integrated provider-agnostic LLM support for Gemini, OpenAI, OpenRouter and Anthropic.
+  Added automated tests covering core support workflows and application behaviour.
+  200 automated tests.
 
-**Tech Stack:** Python, Django, LLM Integration, RAG, ChromaDB.
+**Tech Stack:** Python, Django, SQLite, SQLite FTS5, LLMs, AI Agents, Tool Calling, SSE, Pytest.
 
 ---
 
